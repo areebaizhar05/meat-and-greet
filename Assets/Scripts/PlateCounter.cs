@@ -4,12 +4,12 @@ using UnityEngine;
 public class PlateCounter : MonoBehaviour, Interactable
 {
     //only works when the player's hands are empty (one plate at a time).
-    public bool CanInteract(PlayerInteractor player)
+    public bool CanInteract(PlayerController player)
     {
         return !player.holdingPlate;
     }
 
-    public void Interact(PlayerInteractor player)
+    public void Interact(PlayerController player)
     {
         player.holdingPlate = true;
         //Debug.Log("[Player] Picked up a " + OrderManager.Dish);

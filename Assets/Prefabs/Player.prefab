@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5261955444930348826}
   - component: {fileID: 742280720618271188}
-  - component: {fileID: 876123021952348919}
   - component: {fileID: 201202842063258599}
   m_Layer: 0
   m_Name: Visual
@@ -93,20 +92,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &876123021952348919
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 996159023148336625}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dfd76eb6954a24446acd30cafa90746c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpriteAnimator
-  animator: {fileID: 0}
-  movement: {fileID: 5724523034173233108}
 --- !u!95 &201202842063258599
 Animator:
   serializedVersion: 7
@@ -140,8 +125,7 @@ GameObject:
   - component: {fileID: 742262026658796228}
   - component: {fileID: 4438865127583449156}
   - component: {fileID: 6741610230081433550}
-  - component: {fileID: 5724523034173233108}
-  - component: {fileID: 2168606821627100383}
+  - component: {fileID: 5617511234043342511}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -238,22 +222,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &5724523034173233108
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7914983915941877959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 074f52288781c2b439b77c5c5798d59d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TopDownPlayerMovement
-  moveSpeed: 5
-  walkableArea: {fileID: 0}
-  edgePadding: 0.05
---- !u!114 &2168606821627100383
+--- !u!114 &5617511234043342511
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -264,5 +233,11 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9326b96d64f3bd84d840fa2b773611da, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractor
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  moveSpeed: 5
+  walkableArea: {fileID: 0}
+  edgePadding: 0.05
   radius: 1.2
+  holdingPlate: 0
+  heldPlateVisual: {fileID: 0}
+  animator: {fileID: 0}
