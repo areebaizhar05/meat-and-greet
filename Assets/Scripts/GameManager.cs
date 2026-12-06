@@ -2,15 +2,13 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-//one per scene. Owns the round: coins, meat, sanity, the 3 minute timer, game over and restart.
-//other scripts only REPORT what happened (table cleaned, customer killed...). The rules for
-//how many coins / how much sanity that is worth all live here, so balancing is one place.
+//singleton main hub of the whole game, all fucntions likee coin count strike coutn etc are called in ehre.
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
     [Header("Round")]
-    public float roundSeconds = 180f;      //3 minutes
+    public float roundSeconds = 12f;      //2 minutes
 
     [Header("Coins")]
     public int coinsForCleanTable = 3;     //cleaned a normal customer's table
@@ -77,7 +75,7 @@ public class GameManager : MonoBehaviour
         if (hud != null) hud.SetTimer(TimeLeft);
     }
 
-    // ---------- things that happen in the cafe ----------
+    //in gameplay options:
 
     //player pressed Q on a dirty table.
     public void TableCleaned(bool servedAnomalyHere)
@@ -104,7 +102,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    //player pressed F on someone.
+    //player pressed F on customer
     public void Killed(bool wasAnomaly)
     {
         if (wasAnomaly) ChangeSanity(sanityKillAnomaly);
@@ -119,7 +117,8 @@ public class GameManager : MonoBehaviour
         if (hud != null) hud.SetMeat(Meat);
     }
 
-    // ---------- helpers ----------
+    //resource manage
+
 
     void AddCoins(int amount)
     {
@@ -163,6 +162,8 @@ public class GameManager : MonoBehaviour
         GameAnalytics.Record("gameOver", "strikes", mistakes);
         GameAnalytics.Flush();
     }
+
+    //press R
 
     void Restart()
     {

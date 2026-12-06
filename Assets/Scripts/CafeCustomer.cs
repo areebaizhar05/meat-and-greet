@@ -8,7 +8,7 @@ public class CafeCustomer : MonoBehaviour, Interactable
 
     public float walkSpeed = 2.5f;
     public float framesPerSecond = 6f;
-    public float waitSeconds = 20f;   //if unserved, leeaves after 20 secs
+    public float waitSeconds = 20f;   //if unserved, leeaves after 20 secs - can change this later
     public float eatSeconds = 5f;     //if served, eats and leeave after 5 secs
 
     //Anomaly settings for its prefab!
@@ -259,7 +259,7 @@ public class CafeCustomer : MonoBehaviour, Interactable
         Destroy(gameObject);
     }
 
-    // E works on a seated customer who hasn't been served yet.
+    // E works on a seated customer who hasn't been served yet - not on an empty table
     public bool CanInteract(PlayerController player)
     {
         return state == State.Seated && !order.served;

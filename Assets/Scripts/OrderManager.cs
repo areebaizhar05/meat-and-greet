@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-//a calss for ONE customer's order.
+//a calss for ONE customer's order. Console log
 public class Order
 {
     public int id;
