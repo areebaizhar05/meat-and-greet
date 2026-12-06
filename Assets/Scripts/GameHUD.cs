@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-//the GameManager calls these methods whenever something changes.
+//the GameManager calls these methods whenever something changes. dispaly resources like coin and meat count, sanity, timer, gaemover screen 
 public class GameHUD : MonoBehaviour
 {
     [Header("Top right")]
@@ -42,14 +42,14 @@ public class GameHUD : MonoBehaviour
         if (sanityFill) sanityFill.color = Color.Lerp(sanityEmpty, sanityFull, value);
     }
 
-    public void ShowGameOver(string reason, int coins, int meat)
+    public void ShowGameOver(string reason, int coins, int meat) // gameover screen
     {
         if (gameOverReasonText) gameOverReasonText.text = reason;
         if (summaryText) summaryText.text = "Coins collected: " + coins + "\nMeat collected: " + meat;
         if (gameOverPanel) gameOverPanel.SetActive(true);
     }
 
-    public void HideGameOver()
+    public void HideGameOver() // keep it hidden lowk until event is triggered
     {
         if (gameOverPanel) gameOverPanel.SetActive(false);
     }
