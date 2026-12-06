@@ -142,7 +142,7 @@ public sealed class CafeNavGrid
         cells.Reverse();
 
         var points = new List<Vector3>(cells.Count + 1);
-        for (int i = 1; i < cells.Count; i++)   // skip the start cell, we are already there
+        for (int i = 1; i < cells.Count; i++)   
             points.Add(CellCenter(cells[i]));
         points.Add(exactEnd);
         return points;
