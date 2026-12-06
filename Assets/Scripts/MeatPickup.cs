@@ -1,24 +1,22 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-//onhe Meat prefab. The meat hops out of the dead anomaly, bounces a few times
-//lowk fake gravity, then stays in one spot. Walk overthe region of it to collect it.
+
 public class MeatPickup : MonoBehaviour
 {
-    public float gravity = 25f;        //how fast it falls back down
-    public float bounciness = 0.5f;    //0.5 =every bounce is half as high as the last
-    public float pickupRadius = 0.7f;  //how close the player must be to collect it
+    public float gravity = 25f;        
+    public float bounciness = 0.5f;    
+    public float pickupRadius = 0.7f;  
 
-    Vector2 ground;      //where the meat is on the floor
-    float height;        //how high above the floor it is right now
-    float upSpeed;       //up/down speed (positive = going up)
-    Vector2 slide;       //sideways speed
+    Vector2 ground;      
+    float height;        
+    float upSpeed;       
+    Vector2 slide;      
     float z;
     bool landed;
     bool collected;
-    List<MeatPickup> group;   //the 3 pieces from the same anomaly
+    List<MeatPickup> group;   
 
-    //called by the dying anomaly right after it creates the meat.
     public void Launch(List<MeatPickup> pieces)
     {
         group = pieces;
@@ -42,9 +40,9 @@ public class MeatPickup : MonoBehaviour
             if (height <= 0f)
             {
                 height = 0f;
-                upSpeed = -upSpeed * bounciness;   //bounce back up, lower each time
-                slide *= 0.6f;                     //lose some sideways speed
-                if (upSpeed < 1.5f)                //too small to bounce again: stop here
+                upSpeed = -upSpeed * bounciness;   
+                slide *= 0.6f;                     
+                if (upSpeed < 1.5f)              
                 {
                     landed = true;
                     slide = Vector2.zero;
@@ -55,14 +53,12 @@ public class MeatPickup : MonoBehaviour
             return;
         }
 
-        //landed: wait for the player to walk over it.
-        TopDownPlayerMovement player = TopDownPlayerMovement.Active;
+        PlayerController player = PlayerController.Active;
         if (player == null) return;
         if (Vector2.Distance(player.FeetPosition, ground) <= pickupRadius)
             Collect();
     }
 
-    // Picking up one piece collects all the pieces from that anomaly.
     void Collect()
     {
         int count = group.Count;
@@ -72,6 +68,7 @@ public class MeatPickup : MonoBehaviour
             piece.collected = true;
             Destroy(piece.gameObject);
         }
-        Debug.Log("+" + count + " meat collected");
+        GameAnalytics.Record("meatCollected", "count", count);
+        if (GameManager.Instance != null) GameManager.Instance.MeatCollected(count);   //3 pieces = +3 meat
     }
 }
