@@ -28,4 +28,15 @@ public class TableVisuals : MonoBehaviour
 
     public void SetPlate(bool on) { if (plateVisual) plateVisual.SetActive(on); } //show or hide the plate
     public void SetDirty(bool on) { if (dirtyVisual) dirtyVisual.SetActive(on); } //show  or hide the dirty cash
+
+    //show the plate on the table with the dish that was served
+    public void ShowDish(int dish)
+    {
+        if (plateVisual == null) return;
+
+        SpriteRenderer sr = plateVisual.GetComponentInChildren<SpriteRenderer>();
+        if (sr != null && dish >= 0) sr.sprite = DishData.Get(dish).sprite;
+
+        plateVisual.SetActive(true);
+    }
 }

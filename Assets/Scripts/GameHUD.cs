@@ -14,6 +14,11 @@ public class GameHUD : MonoBehaviour
     public float timerWarningSeconds = 30f;   //timer turns red below this
 
     [Header("Bottom")]
+
+    [Header("Low sanity warning")]
+    public CanvasGroup sanityWarning;        
+    public float sanityWarningLevel = 0.35f;   //shows at or below this (1/3 = after two customer kills)
+    bool warningOn;
     public Slider sanityBar;
     public Image sanityFill;                  //the Fill image inside the slider
     public Color sanityFull = new Color(0.35f, 0.85f, 0.4f);
@@ -40,10 +45,19 @@ public class GameHUD : MonoBehaviour
     {
         if (sanityBar) sanityBar.value = value;
         if (sanityFill) sanityFill.color = Color.Lerp(sanityEmpty, sanityFull, value);
+        warningOn = value <= sanityWarningLevel;
+    }
+
+    void Update()
+    {
+        if (sanityWarning == null) return;
+        if (!warningOn) { sanityWarning.alpha = 0f; return; }
+        sanityWarning.alpha = 0.65f + 0.35f * Mathf.Sin(Time.unscaledTime * 6f);  
     }
 
     public void ShowGameOver(string reason, int coins, int meat) // gameover screen
     {
+        warningOn = false;
         if (gameOverReasonText) gameOverReasonText.text = reason;
         if (summaryText) summaryText.text = "Coins collected: " + coins + "\nMeat collected: " + meat;
         if (gameOverPanel) gameOverPanel.SetActive(true);

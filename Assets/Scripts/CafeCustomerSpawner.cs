@@ -15,14 +15,22 @@ public class CafeCustomerSpawner : MonoBehaviour
     public Tilemap floor;               
 
     public float firstDelay = 1f; //delay before 1st cusotmer spawn
-    public float minGap = 2f;           //buffer time in seconds between customers
-    public float maxGap = 5f;
+  
+
+    [Header("Pace (start of round -> end of round)")]
+    public Vector2 gapAtStart = new Vector2(5f, 8f);    //gap between customers at start of round, slow
+    public Vector2 gapAtEnd = new Vector2(1.5f, 3f);    //gap near the end, way faster
+    public float waitMultiplierAtStart = 1.5f;          //at start customers wait longer (1.5x the wait seconds on the prefab)
+    public float waitMultiplierAtEnd = 0.6f;            //near the end they get impatient (0.6x)
+
+
     public Vector2 feetClearance = new Vector2(0.6f, 0.3f);
     public int firstAnomalyMax = 5;      //first anomaly is customer number 1 to this
 
     CafeNavGrid grid;
     TableState[] tables;
     bool[] servedAnomalyAt;   //true while a table is dirty because an anomaly was served there
+    int[] payoutAt;   //coins this table pays when cleaned (0 if the wrong dish was served)
     float timer;
     int customersSpawned;
     int nextAnomalyAt;
@@ -36,15 +44,22 @@ public class CafeCustomerSpawner : MonoBehaviour
         //every table starts clean.
         tables = new TableState[seats.Length];
         servedAnomalyAt = new bool[seats.Length];
+        payoutAt = new int[seats.Length];
         for (int i = 0; i < tables.Length; i++)
             tables[i] = TableState.Clean;
 
         OrderManager.Clear(); //empty order list
-        //Debug.Log("[Table] All " + tables.Length + " tables are clean");
+        //Debug.Log("[Table] All " + tables.Length + " tables are clean"); lowk dont need console anymore because audios and table cards would coop
         timer = firstDelay;
 
         customersSpawned = 0;
         nextAnomalyAt = Random.Range(1, firstAnomalyMax + 1);
+    }
+
+    //called by the customer when a plate is served
+    public void SetPayout(int table, int payout)
+    {
+        payoutAt[table] = payout;
     }
 
     void Update()
@@ -60,7 +75,10 @@ public class CafeCustomerSpawner : MonoBehaviour
         }
 
         SpawnCustomer(table);
-        timer = Random.Range(minGap, maxGap);
+        //timer = Random.Range(minGap, maxGap);
+
+        Vector2 gap = Vector2.Lerp(gapAtStart, gapAtEnd, Progress());
+        timer = Random.Range(gap.x, gap.y);
     }
 
     //returns a random clean table, or -1 if there is none.
@@ -87,6 +105,7 @@ public class CafeCustomerSpawner : MonoBehaviour
         if (anomaly)
         {
             customer = Instantiate(anomalyPrefab, transform.position, Quaternion.identity);
+            if (AudioManager.Instance != null) AudioManager.Instance.PlayAnomalyEnter();
             Debug.Log("Customer In!!");
             nextAnomalyAt = customersSpawned + Random.Range(3, 7);   //next one in 3 to 6 customers
             //Debug.Log("[Spawner] Anomaly arrived (customer #" + customersSpawned + ")");
@@ -97,6 +116,7 @@ public class CafeCustomerSpawner : MonoBehaviour
             look = customerSheets[Random.Range(0, customerSheets.Length)];
             customer = Instantiate(customerPrefab, transform.position, Quaternion.identity);
         }
+        customer.waitSeconds *= Mathf.Lerp(waitMultiplierAtStart, waitMultiplierAtEnd, Progress());
         tables[table] = TableState.Occupied;
         customer.Init(this, grid, look, table, seats[table].position, transform.position);
     }
@@ -119,6 +139,7 @@ public class CafeCustomerSpawner : MonoBehaviour
             tables[table] = TableState.Clean;
             visuals?.SetDirty(false);
             //Debug.Log("[Table] Table " + (table + 1) + " is free (customer was not served)");
+            payoutAt[table] = 0;
         }
     }
 
@@ -138,8 +159,9 @@ public class CafeCustomerSpawner : MonoBehaviour
                 tables[i] = TableState.Clean;
                 visuals?.SetDirty(false);
                 //Debug.Log("[Table] Table " + (i + 1) + " cleaned");
-                if (GameManager.Instance != null) GameManager.Instance.TableCleaned(servedAnomalyAt[i]);   //+3 normal, -3 anomaly
+                if (GameManager.Instance != null) GameManager.Instance.TableCleaned(servedAnomalyAt[i], payoutAt[i]);
                 servedAnomalyAt[i] = false;
+                payoutAt[i] = 0;
                 return true;
             }
         }
@@ -147,6 +169,8 @@ public class CafeCustomerSpawner : MonoBehaviour
     }
 
     //green circle = entrance, cyan circles = seats (only in the scene view)
+
+    float Progress() => GameManager.Instance != null ? GameManager.Instance.Progress : 0f;
     void OnDrawGizmos()
     {
         Gizmos.color = Color.green;

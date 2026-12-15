@@ -27,6 +27,7 @@ public class PlayerController : MonoBehaviour
     [Header("Interaction")]
     public float radius = 1.2f;
     public bool holdingPlate;            //is the player carrying a plate? (only one at a time)
+    public int heldDish = -1;   //which dish is being carried (0, 1, 2)
     public GameObject heldPlateVisual;
 
     [Header("Animation")]
@@ -80,10 +81,18 @@ public class PlayerController : MonoBehaviour
     
     void Update()
     {
-        if (heldPlateVisual != null) heldPlateVisual.SetActive(holdingPlate);
+        if (heldPlateVisual != null)
+        {
+            heldPlateVisual.SetActive(holdingPlate);
+            if (holdingPlate && heldDish >= 0)
+            {
+                SpriteRenderer sr = heldPlateVisual.GetComponent<SpriteRenderer>();
+                if (sr != null) sr.sprite = DishData.Get(heldDish).sprite;
+            }
+        }
 
-        //game over: stand still, ignore E/Q/F. (R is the GameManager's job.)
-        if (GameManager.Instance != null && GameManager.Instance.IsOver)
+        //game over (or pause when in shop): stand still, ignore E/Q/F. (R is the GameManager's job.)
+        if (GameManager.Instance != null && (GameManager.Instance.IsOver || GameManager.Instance.ShopOpen))
         {
             moveInput = Vector2.zero;
             Animate();
@@ -202,6 +211,8 @@ public class PlayerController : MonoBehaviour
 
     void PressF()
     {
+        if (RatAnomaly.Active != null && RatAnomaly.Active.TryKill(transform.position, radius)) return;
+
         foreach (Collider2D hit in Physics2D.OverlapCircleAll(transform.position, radius))
         {
             CafeCustomer customer = hit.GetComponentInParent<CafeCustomer>();

@@ -1,0 +1,2795 @@
+fileFormatVersion: 2
+guid: 1e3fd86e52f73d44cb8639e9bc687839
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6554075037655416456
+    second: dish_2_0
+  - first:
+      213: 6258768442512348318
+    second: dish_2_1
+  - first:
+      213: 1950058439400791102
+    second: dish_2_2
+  - first:
+      213: 2414342705197795557
+    second: dish_2_3
+  - first:
+      213: -5620326392045513203
+    second: dish_2_4
+  - first:
+      213: 2718136007916612190
+    second: dish_2_5
+  - first:
+      213: -8050572144356338979
+    second: dish_2_6
+  - first:
+      213: -3625537241511529516
+    second: dish_2_7
+  - first:
+      213: 8460487485184014846
+    second: dish_2_8
+  - first:
+      213: 6460843891660404655
+    second: dish_2_9
+  - first:
+      213: 2419866033616883361
+    second: dish_2_10
+  - first:
+      213: 4379339085056343811
+    second: dish_2_11
+  - first:
+      213: -6491132432679235997
+    second: dish_2_12
+  - first:
+      213: -4765312871119819952
+    second: dish_2_13
+  - first:
+      213: 8812281705011556078
+    second: dish_2_14
+  - first:
+      213: -6919901288875317148
+    second: dish_2_15
+  - first:
+      213: -421124001321836015
+    second: dish_2_16
+  - first:
+      213: -8486391900912535222
+    second: dish_2_17
+  - first:
+      213: 1323809472138385052
+    second: dish_2_18
+  - first:
+      213: 7033175564813599076
+    second: dish_2_19
+  - first:
+      213: -1804107760272680084
+    second: dish_2_20
+  - first:
+      213: -3014370242729775797
+    second: dish_2_21
+  - first:
+      213: -2667681779183164868
+    second: dish_2_22
+  - first:
+      213: 4226305536955594743
+    second: dish_2_23
+  - first:
+      213: 4533338400780453549
+    second: dish_2_24
+  - first:
+      213: -2314040837693096947
+    second: dish_2_25
+  - first:
+      213: -446920402833956248
+    second: dish_2_26
+  - first:
+      213: 877677044637609800
+    second: dish_2_27
+  - first:
+      213: 3468431244737306989
+    second: dish_2_28
+  - first:
+      213: 2107698724711673982
+    second: dish_2_29
+  - first:
+      213: 8666528338684973602
+    second: dish_2_30
+  - first:
+      213: -2143814248270759468
+    second: dish_2_31
+  - first:
+      213: -202938758042523462
+    second: dish_2_32
+  - first:
+      213: -17968339436191589
+    second: dish_2_33
+  - first:
+      213: -3367276280372441322
+    second: dish_2_34
+  - first:
+      213: 582895046453482736
+    second: dish_2_35
+  - first:
+      213: 2681166548260759516
+    second: dish_2_36
+  - first:
+      213: 6526096267916399662
+    second: dish_2_37
+  - first:
+      213: -6965542962552091760
+    second: dish_2_38
+  - first:
+      213: -5466922677069473567
+    second: dish_2_39
+  - first:
+      213: 5658373252753580992
+    second: dish_2_40
+  - first:
+      213: 1422214016189723634
+    second: dish_2_41
+  - first:
+      213: 956063933261916851
+    second: dish_2_42
+  - first:
+      213: 6996762187294876790
+    second: dish_2_43
+  - first:
+      213: 4696924945001750458
+    second: dish_2_44
+  - first:
+      213: 8441532181826125835
+    second: dish_2_45
+  - first:
+      213: 8552919005643792188
+    second: dish_2_46
+  - first:
+      213: -8499432086869703604
+    second: dish_2_47
+  - first:
+      213: 1682399033059924249
+    second: dish_2_48
+  - first:
+      213: 1814092232340427911
+    second: dish_2_49
+  - first:
+      213: -1547010703374740620
+    second: dish_2_50
+  - first:
+      213: 5509888337330938576
+    second: dish_2_51
+  - first:
+      213: -7379087160419780330
+    second: dish_2_52
+  - first:
+      213: 1032849947596353774
+    second: dish_2_53
+  - first:
+      213: -2995098462995965828
+    second: dish_2_54
+  - first:
+      213: -7691794368670185939
+    second: dish_2_55
+  - first:
+      213: -8617507866856924261
+    second: dish_2_56
+  - first:
+      213: 5390692035648611997
+    second: dish_2_57
+  - first:
+      213: 961236302293459653
+    second: dish_2_58
+  - first:
+      213: -4795786163464947614
+    second: dish_2_59
+  - first:
+      213: 4503066330164606775
+    second: dish_2_60
+  - first:
+      213: 2325713982038656012
+    second: dish_2_61
+  - first:
+      213: -4149978139080465944
+    second: dish_2_62
+  - first:
+      213: 6254079012275554256
+    second: dish_2_63
+  - first:
+      213: 4560417034186332195
+    second: dish_2_64
+  - first:
+      213: 8539248251541716250
+    second: dish_2_65
+  - first:
+      213: -8734674948668016024
+    second: dish_2_66
+  - first:
+      213: 1704796075433142255
+    second: dish_2_67
+  - first:
+      213: -841513600949196321
+    second: dish_2_68
+  - first:
+      213: 5116051916151579455
+    second: dish_2_69
+  - first:
+      213: 9153031947184173498
+    second: dish_2_70
+  - first:
+      213: -5444748317280992716
+    second: dish_2_71
+  - first:
+      213: 6786321084024337502
+    second: dish_2_72
+  - first:
+      213: 3265944311751210363
+    second: dish_2_73
+  - first:
+      213: -1747478386333383348
+    second: dish_2_74
+  - first:
+      213: -7662410113870633010
+    second: dish_2_75
+  - first:
+      213: -4292127891704758818
+    second: dish_2_76
+  - first:
+      213: 8197330888437622987
+    second: dish_2_77
+  - first:
+      213: 4697761172723499333
+    second: dish_2_78
+  - first:
+      213: 5180819074929443857
+    second: dish_2_79
+  - first:
+      213: -4821324611682497885
+    second: dish_2_80
+  - first:
+      213: -7001127374783521347
+    second: dish_2_81
+  - first:
+      213: 6736844550582666215
+    second: dish_2_82
+  - first:
+      213: 3996037938576651616
+    second: dish_2_83
+  - first:
+      213: -1031706907342632328
+    second: dish_2_84
+  - first:
+      213: 7256564194698998160
+    second: dish_2_85
+  - first:
+      213: -4061255500833568861
+    second: dish_2_86
+  - first:
+      213: 1210684472713602735
+    second: dish_2_87
+  - first:
+      213: 7073333980311401052
+    second: dish_2_88
+  - first:
+      213: -48301896796362008
+    second: dish_2_89
+  - first:
+      213: 384050636534803122
+    second: dish_2_90
+  - first:
+      213: -2881296408975128801
+    second: dish_2_91
+  - first:
+      213: 717887975384383841
+    second: dish_2_92
+  - first:
+      213: -3018077842722981580
+    second: dish_2_93
+  - first:
+      213: 1945792861508563174
+    second: dish_2_94
+  - first:
+      213: -8503279714504776755
+    second: dish_2_95
+  - first:
+      213: -7311626103821336746
+    second: dish_2_96
+  - first:
+      213: -792976079731774883
+    second: dish_2_97
+  - first:
+      213: 3542600841595278926
+    second: dish_2_98
+  - first:
+      213: -3944986605443635640
+    second: dish_2_99
+  - first:
+      213: -2278593870694954917
+    second: dish_2_100
+  - first:
+      213: -8611036004222926342
+    second: dish_2_101
+  - first:
+      213: -6687509443393058115
+    second: dish_2_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dish_2_0
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1990
+        width: 96
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8714b4d6a7f3b05a0800000000000000
+      internalID: -6554075037655416456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_1
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 2022
+        width: 51
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e949f53fcbc9bd650800000000000000
+      internalID: 6258768442512348318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 2017
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c9cbb91dfff0b10800000000000000
+      internalID: 1950058439400791102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_3
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 2038
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8ce5d06e7718120800000000000000
+      internalID: 2414342705197795557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_4
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 2038
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06df589ce69002b0800000000000000
+      internalID: -5620326392045513203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_5
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1975
+        width: 391
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a61134c42c8b520800000000000000
+      internalID: 2718136007916612190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_6
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 1975
+        width: 56
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd25cf8d94f964090800000000000000
+      internalID: -8050572144356338979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_7
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1812
+        width: 134
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d371c776118fadc0800000000000000
+      internalID: -3625537241511529516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_8
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 2039
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f70dca80b96570800000000000000
+      internalID: 8460487485184014846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_9
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 2037
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7bba7d94789a950800000000000000
+      internalID: 6460843891660404655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_10
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 2036
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae84c92657159120800000000000000
+      internalID: 2419866033616883361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_11
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 2021
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f74c3f1b986cc30800000000000000
+      internalID: 4379339085056343811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_12
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 2012
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e0328a17ddae5a0800000000000000
+      internalID: -6491132432679235997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_13
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 2005
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b6e4101353eddb0800000000000000
+      internalID: -4765312871119819952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_14
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1986
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee23ef65838b4a70800000000000000
+      internalID: 8812281705011556078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_15
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 1999
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468a1d3e07297ff90800000000000000
+      internalID: -6919901288875317148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_16
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 1993
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11222d6b3fdd72af0800000000000000
+      internalID: -421124001321836015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_17
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1996
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a493b5967874a3a80800000000000000
+      internalID: -8486391900912535222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_18
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1987
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c961b1973bd1f5210800000000000000
+      internalID: 1323809472138385052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_19
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 1929
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4610cafa9ebda9160800000000000000
+      internalID: 7033175564813599076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_20
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1930
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bdb64fc8586f6e0800000000000000
+      internalID: -1804107760272680084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_21
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 1919
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d659c2c3eca26d0800000000000000
+      internalID: -3014370242729775797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2018
+        height: 1766
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32610a4e8d7afad0800000000000000
+      internalID: -2667681779183164868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_23
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 98
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f731827e7ad6aa30800000000000000
+      internalID: 4226305536955594743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da60821c147a9ee30800000000000000
+      internalID: 4533338400780453549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_25
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c3e815e10e2efd0800000000000000
+      internalID: -2314040837693096947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_26
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8622532f2483cc9f0800000000000000
+      internalID: -446920402833956248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_27
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 0
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fa3293f922e2c00800000000000000
+      internalID: 877677044637609800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_28
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 44
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61ee6e27d7522030800000000000000
+      internalID: 3468431244737306989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_29
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70bbf3b2dc004d10800000000000000
+      internalID: 2107698724711673982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_30
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 9
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2229c275b91b54870800000000000000
+      internalID: 8666528338684973602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_31
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d97663bc44af32e0800000000000000
+      internalID: -2143814248270759468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_32
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab867b756440f2df0800000000000000
+      internalID: -202938758042523462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_33
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 40
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90c3b6f3e920cff0800000000000000
+      internalID: -17968339436191589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_34
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f4dc740180541d0800000000000000
+      internalID: -3367276280372441322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_35
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 23
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4d139d4fbd61800800000000000000
+      internalID: 582895046453482736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_36
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd72ebc25ca653520800000000000000
+      internalID: 2681166548260759516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_37
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24d82b9af9519a50800000000000000
+      internalID: 6526096267916399662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_38
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b4c51a49b655f90800000000000000
+      internalID: -6965542962552091760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_39
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 66
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e81fba4ac69124b0800000000000000
+      internalID: -5466922677069473567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_40
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 0
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3e2f87e74968e40800000000000000
+      internalID: 5658373252753580992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_41
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 88
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3f19dcc18bcb310800000000000000
+      internalID: 1422214016189723634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_42
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 110
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baa3a4f41f944d00800000000000000
+      internalID: 956063933261916851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 4
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674a89f832e791160800000000000000
+      internalID: 6996762187294876790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_44
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 57
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf10832a54de2140800000000000000
+      internalID: 4696924945001750458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_45
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 6
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0046c15bc8562570800000000000000
+      internalID: 8441532181826125835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_46
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 45
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fd514358212b670800000000000000
+      internalID: 8552919005643792188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_47
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4403958c83fb0a80800000000000000
+      internalID: -8499432086869703604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_48
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 181
+        width: 180
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9195fffb105195710800000000000000
+      internalID: 1682399033059924249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_49
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784527a1643fc2910800000000000000
+      internalID: 1814092232340427911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_50
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 48
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4731f9136f9e78ae0800000000000000
+      internalID: -1547010703374740620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_51
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 65
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2adaa004e077c40800000000000000
+      internalID: 5509888337330938576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_52
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619788cd257389990800000000000000
+      internalID: -7379087160419780330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_53
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 130
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0f2c81e8b655e00800000000000000
+      internalID: 1032849947596353774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_54
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 61
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c789ecd01d54f66d0800000000000000
+      internalID: -2995098462995965828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_55
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26401a46c1414590800000000000000
+      internalID: -7691794368670185939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_56
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bdbdaa046786880800000000000000
+      internalID: -8617507866856924261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_57
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96ec5668d59fca40800000000000000
+      internalID: 5390692035648611997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_58
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c26967f25ff65d00800000000000000
+      internalID: 961236302293459653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_59
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 71
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26830fbb4e1f17db0800000000000000
+      internalID: -4795786163464947614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_60
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 40
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737bb7118fa1e7e30800000000000000
+      internalID: 4503066330164606775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_61
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 96
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04c2946b88964020800000000000000
+      internalID: 2325713982038656012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_62
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1e87abed05866c0800000000000000
+      internalID: -4149978139080465944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_63
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 17
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d709e3e9b3fac650800000000000000
+      internalID: 6254079012275554256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_64
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 69
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3281156612bd94f30800000000000000
+      internalID: 4560417034186332195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_65
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 35
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1df40aba01818670800000000000000
+      internalID: 8539248251541716250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_66
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ab328996338c680800000000000000
+      internalID: -8734674948668016024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_67
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 104
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe72caa8ff6a8a710800000000000000
+      internalID: 1704796075433142255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_68
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 45
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd963c5a6d75254f0800000000000000
+      internalID: -841513600949196321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_69
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 127
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33ebaa9c1edff640800000000000000
+      internalID: 5116051916151579455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_70
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1f6b5af0a160f70800000000000000
+      internalID: 9153031947184173498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_71
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 84
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4328f01c04e5074b0800000000000000
+      internalID: -5444748317280992716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_72
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 73
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54b309021bdd2e50800000000000000
+      internalID: 6786321084024337502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_73
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 66
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75732e3c07f25d20800000000000000
+      internalID: 3265944311751210363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_74
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c450de98aa5bfb7e0800000000000000
+      internalID: -1747478386333383348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_75
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7616f3996a9a590800000000000000
+      internalID: -7662410113870633010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_76
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd34645c6c4f64c0800000000000000
+      internalID: -4292127891704758818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_77
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 21
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc869aff205c2c170800000000000000
+      internalID: 8197330888437622987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_78
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 81
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5418ec395ecc13140800000000000000
+      internalID: 4697761172723499333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_79
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114ccbedf77f5e740800000000000000
+      internalID: 5180819074929443857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_80
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 22
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa01d56fc6371db0800000000000000
+      internalID: -4821324611682497885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_81
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdd3c60fbff6de90800000000000000
+      internalID: -7001127374783521347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_82
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 37
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e38188ec641e7d50800000000000000
+      internalID: 6736844550582666215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_83
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06578dd4557c47730800000000000000
+      internalID: 3996037938576651616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_84
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 9
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a8683b804aea1f0800000000000000
+      internalID: -1031706907342632328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_85
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 44
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0913ada20be74b460800000000000000
+      internalID: 7256564194698998160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_86
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7c6b2b3a583a7c0800000000000000
+      internalID: -4061255500833568861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_87
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 20
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6ec2b0d173dc010800000000000000
+      internalID: 1210684472713602735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_88
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 119
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52392a67c7892260800000000000000
+      internalID: 7073333980311401052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_89
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 71
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa9774ea5645ff0800000000000000
+      internalID: -48301896796362008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_90
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 65
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba6b66e40c645500800000000000000
+      internalID: 384050636534803122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_91
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 23
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17cd6a8e249308d0800000000000000
+      internalID: -2881296408975128801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_92
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 0
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1618f416f4376f900800000000000000
+      internalID: 717887975384383841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_93
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 105
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439f4084132ad16d0800000000000000
+      internalID: -3018077842722981580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_94
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 44
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e075bc5c48d00b10800000000000000
+      internalID: 1945792861508563174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_95
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc36827e6284ef980800000000000000
+      internalID: -8503279714504776755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_96
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 63
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f71471cc2e78a90800000000000000
+      internalID: -7311626103821336746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_97
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 73
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aa434f478cef4f0800000000000000
+      internalID: -792976079731774883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_98
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46594822b8d92130800000000000000
+      internalID: 3542600841595278926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_99
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 71
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846abd275979049c0800000000000000
+      internalID: -3944986605443635640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_100
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 77
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5848d572fec060e0800000000000000
+      internalID: -2278593870694954917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_101
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1813c90647f7880800000000000000
+      internalID: -8611036004222926342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dish_2_102
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba8c7ad7913133a0800000000000000
+      internalID: -6687509443393058115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dish_2_0: -6554075037655416456
+      dish_2_1: 6258768442512348318
+      dish_2_10: 2419866033616883361
+      dish_2_100: -2278593870694954917
+      dish_2_101: -8611036004222926342
+      dish_2_102: -6687509443393058115
+      dish_2_11: 4379339085056343811
+      dish_2_12: -6491132432679235997
+      dish_2_13: -4765312871119819952
+      dish_2_14: 8812281705011556078
+      dish_2_15: -6919901288875317148
+      dish_2_16: -421124001321836015
+      dish_2_17: -8486391900912535222
+      dish_2_18: 1323809472138385052
+      dish_2_19: 7033175564813599076
+      dish_2_2: 1950058439400791102
+      dish_2_20: -1804107760272680084
+      dish_2_21: -3014370242729775797
+      dish_2_22: -2667681779183164868
+      dish_2_23: 4226305536955594743
+      dish_2_24: 4533338400780453549
+      dish_2_25: -2314040837693096947
+      dish_2_26: -446920402833956248
+      dish_2_27: 877677044637609800
+      dish_2_28: 3468431244737306989
+      dish_2_29: 2107698724711673982
+      dish_2_3: 2414342705197795557
+      dish_2_30: 8666528338684973602
+      dish_2_31: -2143814248270759468
+      dish_2_32: -202938758042523462
+      dish_2_33: -17968339436191589
+      dish_2_34: -3367276280372441322
+      dish_2_35: 582895046453482736
+      dish_2_36: 2681166548260759516
+      dish_2_37: 6526096267916399662
+      dish_2_38: -6965542962552091760
+      dish_2_39: -5466922677069473567
+      dish_2_4: -5620326392045513203
+      dish_2_40: 5658373252753580992
+      dish_2_41: 1422214016189723634
+      dish_2_42: 956063933261916851
+      dish_2_43: 6996762187294876790
+      dish_2_44: 4696924945001750458
+      dish_2_45: 8441532181826125835
+      dish_2_46: 8552919005643792188
+      dish_2_47: -8499432086869703604
+      dish_2_48: 1682399033059924249
+      dish_2_49: 1814092232340427911
+      dish_2_5: 2718136007916612190
+      dish_2_50: -1547010703374740620
+      dish_2_51: 5509888337330938576
+      dish_2_52: -7379087160419780330
+      dish_2_53: 1032849947596353774
+      dish_2_54: -2995098462995965828
+      dish_2_55: -7691794368670185939
+      dish_2_56: -8617507866856924261
+      dish_2_57: 5390692035648611997
+      dish_2_58: 961236302293459653
+      dish_2_59: -4795786163464947614
+      dish_2_6: -8050572144356338979
+      dish_2_60: 4503066330164606775
+      dish_2_61: 2325713982038656012
+      dish_2_62: -4149978139080465944
+      dish_2_63: 6254079012275554256
+      dish_2_64: 4560417034186332195
+      dish_2_65: 8539248251541716250
+      dish_2_66: -8734674948668016024
+      dish_2_67: 1704796075433142255
+      dish_2_68: -841513600949196321
+      dish_2_69: 5116051916151579455
+      dish_2_7: -3625537241511529516
+      dish_2_70: 9153031947184173498
+      dish_2_71: -5444748317280992716
+      dish_2_72: 6786321084024337502
+      dish_2_73: 3265944311751210363
+      dish_2_74: -1747478386333383348
+      dish_2_75: -7662410113870633010
+      dish_2_76: -4292127891704758818
+      dish_2_77: 8197330888437622987
+      dish_2_78: 4697761172723499333
+      dish_2_79: 5180819074929443857
+      dish_2_8: 8460487485184014846
+      dish_2_80: -4821324611682497885
+      dish_2_81: -7001127374783521347
+      dish_2_82: 6736844550582666215
+      dish_2_83: 3996037938576651616
+      dish_2_84: -1031706907342632328
+      dish_2_85: 7256564194698998160
+      dish_2_86: -4061255500833568861
+      dish_2_87: 1210684472713602735
+      dish_2_88: 7073333980311401052
+      dish_2_89: -48301896796362008
+      dish_2_9: 6460843891660404655
+      dish_2_90: 384050636534803122
+      dish_2_91: -2881296408975128801
+      dish_2_92: 717887975384383841
+      dish_2_93: -3018077842722981580
+      dish_2_94: 1945792861508563174
+      dish_2_95: -8503279714504776755
+      dish_2_96: -7311626103821336746
+      dish_2_97: -792976079731774883
+      dish_2_98: 3542600841595278926
+      dish_2_99: -3944986605443635640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

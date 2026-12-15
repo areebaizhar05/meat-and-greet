@@ -11,9 +11,11 @@ public class GameManager : MonoBehaviour
     public float roundSeconds = 12f;      //2 minutes
 
     [Header("Coins")]
+    public int startingCoins = 10;
     public int coinsForCleanTable = 3;     //cleaned a normal customer's table
     public int coinsServedAnomaly = -3;    //cleaned the table of an anomaly you served
     public int coinsUnservedLeft = -1;     //normal customer walked out without food
+    public int coinsWrongDish = -1;        //served the wrong dish to a normal customer
 
     [Header("Sanity (1 = full bar)")]
     public float sanityKillCustomer = 1f / 3f;     //lost for killing a normal customer
@@ -29,6 +31,9 @@ public class GameManager : MonoBehaviour
     public float Sanity { get; private set; } = 1f;
     public float TimeLeft { get; private set; }
     public bool IsOver { get; private set; }
+    public bool ShopOpen { get; private set; }
+
+    public float Progress => roundSeconds > 0f ? 1f - TimeLeft / roundSeconds : 0f;   //how far the round is, 0 = just started, 1 = over
 
     int mistakes;   //sanity hits this round, sent to analytics as "strikes"
 
@@ -37,6 +42,7 @@ public class GameManager : MonoBehaviour
         Instance = this;
         Time.timeScale = 1f;   //in case the last round ended frozen
         TimeLeft = roundSeconds;
+        Coins = startingCoins; 
     }
 
     void OnDestroy()
@@ -70,17 +76,39 @@ public class GameManager : MonoBehaviour
         if (TimeLeft <= 0f)
         {
             TimeLeft = 0f;
-            EndGame("Time's up!");
+            EndGame("You reached the end of your shift. Good work today!");
         }
         if (hud != null) hud.SetTimer(TimeLeft);
     }
 
+    public void OpenShop()
+    {
+        if (IsOver || ShopOpen) return;
+        ShopOpen = true;
+        Time.timeScale = 0f;   // freezes customers, timers, spawner
+    }
+
+    public void CloseShop()
+    {
+        if (!ShopOpen) return;
+        ShopOpen = false;
+        if (!IsOver) Time.timeScale = 1f;
+    }
+
     //in gameplay options:
 
-    //player pressed Q on a dirty table.
-    public void TableCleaned(bool servedAnomalyHere)
+    //player pressed Q on a dirty table. payout = coins for the dish that was served there.
+    public void TableCleaned(bool servedAnomalyHere, int payout)
     {
-        AddCoins(servedAnomalyHere ? coinsServedAnomaly : coinsForCleanTable);
+        int amount = servedAnomalyHere ? coinsServedAnomaly : payout;
+        AddCoins(amount);
+        Debug.Log("[Coins] Table cleaned: " + (amount >= 0 ? "+" : "") + amount + " (now " + Coins + ")");
+    }
+
+    //served the wrong dish to a normal customer.
+    public void WrongDishServed()
+    {
+        AddCoins(coinsWrongDish);
     }
 
     //a normal customer got up without being served.
@@ -105,6 +133,7 @@ public class GameManager : MonoBehaviour
     //player pressed F on customer
     public void Killed(bool wasAnomaly)
     {
+        if (wasAnomaly && AudioManager.Instance != null) AudioManager.Instance.PlaySquish();
         if (wasAnomaly) ChangeSanity(sanityKillAnomaly);
         else LoseSanity(sanityKillCustomer, "Killed a customer");
     }
@@ -120,11 +149,36 @@ public class GameManager : MonoBehaviour
     //resource manage
 
 
-    void AddCoins(int amount)
+    public void AddCoins(int amount)
     {
         if (IsOver || amount == 0) return;
-        Coins += amount;
+        Coins = Mathf.Max(0, Coins + amount);
         if (hud != null) hud.SetCoins(Coins);
+        if (amount > 0 && AudioManager.Instance != null) AudioManager.Instance.PlayCash();
+    }
+
+    // Returns false (and changes nothing) if the player can't afford it.
+    public bool TrySpendCoins(int amount)
+    {
+        if (IsOver || amount > Coins) return false;
+        Coins -= amount;
+        if (hud != null) hud.SetCoins(Coins);
+        return true;
+    }
+
+    public bool TrySpendMeat(int amount)
+    {
+        if (IsOver || amount > Meat) return false;
+        Meat -= amount;
+        if (hud != null) hud.SetMeat(Meat);
+        return true;
+    }
+
+    public void AddMeat(int amount)
+    {
+        if (IsOver) return;
+        Meat += amount;
+        if (hud != null) hud.SetMeat(Meat);
     }
 
     void LoseSanity(float amount, string reason)
@@ -133,6 +187,7 @@ public class GameManager : MonoBehaviour
         mistakes++;
         GameAnalytics.Record("strikeAdded", "reason", reason);   //same event name as the strike system, so the dashboard keeps working
         Debug.Log("[Sanity] " + reason + " (-" + Mathf.RoundToInt(amount * 100f) + "%)");
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayOof();
         ChangeSanity(-amount);
     }
 

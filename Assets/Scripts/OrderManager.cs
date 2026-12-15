@@ -7,6 +7,8 @@ public class Order
     public int id;
     public int table;
     public bool served;
+    public int dish;   //0,1 or 2
+    public float patience = 1f;   //1 = just sat down, 0 = leaving. order card bar uses this
 }
 
 //keeps a list of all active orders and prints it whenever it changes.
@@ -16,6 +18,9 @@ public static class OrderManager
 
     static List<Order> activeOrders = new List<Order>();
     static int nextId = 1;
+
+    //so OrderBoard can see the orders (it cant change them)
+    public static IReadOnlyList<Order> Active => activeOrders;
 
     public static void Clear()
     {
@@ -29,6 +34,7 @@ public static class OrderManager
         Order order = new Order();
         order.id = nextId;
         order.table = table;
+        order.dish = Random.Range(0, 3);
         nextId++;
 
         activeOrders.Add(order);

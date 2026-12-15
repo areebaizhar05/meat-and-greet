@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f78be76eca02b94081195adb39ed5a6, type: 3}
+  m_Name: DishData
+  m_EditorClassIdentifier: Assembly-CSharp::DishData
+  dishes:
+  - dishName: Dish 1
+    sprite: {fileID: 21300000, guid: d8976621468c65c43a82f9d0e92c9195, type: 3}
+    meatCost: 1
+    payout: 3
+  - dishName: Dish 2
+    sprite: {fileID: 21300000, guid: 1e3fd86e52f73d44cb8639e9bc687839, type: 3}
+    meatCost: 2
+    payout: 5
+  - dishName: Dish 3
+    sprite: {fileID: 21300000, guid: e54613b9aefc9294b856248fcae993ef, type: 3}
+    meatCost: 3
+    payout: 7
