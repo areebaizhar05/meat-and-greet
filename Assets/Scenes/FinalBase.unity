@@ -30059,7 +30059,6 @@ MonoBehaviour:
   cash: {fileID: 8300000, guid: 52d6bb2097bad564eb18876623ee6473, type: 3}
   oof: {fileID: 8300000, guid: 03a7872c1391dc149a4f4a270391ed0d, type: 3}
   squish: {fileID: 8300000, guid: 9d0d9f386b0380d4793ecc6f5411c5a9, type: 3}
-  customerEnter: {fileID: 0}
   anomalyEnter: {fileID: 8300000, guid: 046636da544600a4194e775a99aa265b, type: 3}
   duckVolume: 0.1
   fadeBackSeconds: 1.5
