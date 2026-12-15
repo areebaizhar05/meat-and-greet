@@ -211,6 +211,8 @@ public class PlayerController : MonoBehaviour
 
     void PressF()
     {
+        if (RatAnomaly.Active != null && RatAnomaly.Active.TryKill(transform.position, radius)) return;
+
         foreach (Collider2D hit in Physics2D.OverlapCircleAll(transform.position, radius))
         {
             CafeCustomer customer = hit.GetComponentInParent<CafeCustomer>();

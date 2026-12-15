@@ -6,6 +6,7 @@ public class KitchenCounter : MonoBehaviour, Interactable
     public SpriteRenderer[] slotRenderers;   //one per spot on the counter (3)
 
     int[] slotDish;   //-1 = empty
+    int stolen;
 
     void Awake()
     {
@@ -29,11 +30,44 @@ public class KitchenCounter : MonoBehaviour, Interactable
         }
     }
 
-    public bool HasSpace => Count < Capacity;
+    public bool HasSpace => Count + stolen < Capacity;
+
+    public int StealDish()
+    {
+        for (int i = 0; i < slotDish.Length; i++)
+        {
+            if (slotDish[i] == -1) continue;
+
+            int dish = slotDish[i];
+            slotDish[i] = -1;
+            slotRenderers[i].enabled = false;
+            stolen++;
+            return dish;
+        }
+        return -1;
+    }
+
+    public void ReturnDish(int dish)
+    {
+        stolen--;
+        for (int i = 0; i < slotDish.Length; i++)
+        {
+            if (slotDish[i] != -1) continue;
+
+            slotDish[i] = dish;
+            slotRenderers[i].sprite = DishData.Get(dish).sprite;
+            slotRenderers[i].enabled = true;
+            return;
+        }
+    }
+
+    public void LoseStolenDish() => stolen--;
 
     //called by the kitchen shop. Spends meat and puts the dish on a free spot.
     public bool Cook(int dish)
     {
+        if (!HasSpace) return false;
+
         for (int i = 0; i < slotDish.Length; i++)
         {
             if (slotDish[i] != -1) continue;

@@ -115,7 +115,6 @@ public class CafeCustomerSpawner : MonoBehaviour
         {
             look = customerSheets[Random.Range(0, customerSheets.Length)];
             customer = Instantiate(customerPrefab, transform.position, Quaternion.identity);
-            if (AudioManager.Instance != null) AudioManager.Instance.PlayCustomerEnter();
         }
         customer.waitSeconds *= Mathf.Lerp(waitMultiplierAtStart, waitMultiplierAtEnd, Progress());
         tables[table] = TableState.Occupied;

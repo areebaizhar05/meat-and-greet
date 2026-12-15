@@ -76,7 +76,7 @@ public class GameManager : MonoBehaviour
         if (TimeLeft <= 0f)
         {
             TimeLeft = 0f;
-            EndGame("Time's up!");
+            EndGame("You reached the end of your shift. Good work today!");
         }
         if (hud != null) hud.SetTimer(TimeLeft);
     }

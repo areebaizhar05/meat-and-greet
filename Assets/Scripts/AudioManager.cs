@@ -22,8 +22,6 @@ public class AudioManager : MonoBehaviour
     public AudioClip oof;                    //sanity lost
     public AudioClip squish;                 //anomaly killed
 
-    [Header("Customer enters")]
-    public AudioClip customerEnter;
 
     [Header("Anomaly enters")]
     public AudioClip anomalyEnter;
@@ -44,8 +42,6 @@ public class AudioManager : MonoBehaviour
     public void PlayCash() { Play(cash); }
     public void PlayOof() { Play(oof); }
     public void PlaySquish() { Play(squish); }
-
-    public void PlayCustomerEnter() { Play(customerEnter); }
 
     //plays the anomaly sound and makes the music quiet for that long
     public void PlayAnomalyEnter()

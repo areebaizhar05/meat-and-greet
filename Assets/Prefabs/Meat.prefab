@@ -30,7 +30,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.2, y: 0.2, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 191194839720467170}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7163536018994242950
@@ -107,3 +108,65 @@ MonoBehaviour:
   gravity: 25
   bounciness: 0.5
   pickupRadius: 0.7
+--- !u!1001 &82580534292740149
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6044633775636765092}
+    m_Modifications:
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878558408571584629, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+      propertyPath: m_Name
+      value: BloodSplatter
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+--- !u!4 &191194839720467170 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 252799985845560023, guid: 5a86f554268654f9d97f11b02ed91468, type: 3}
+  m_PrefabInstance: {fileID: 82580534292740149}
+  m_PrefabAsset: {fileID: 0}
