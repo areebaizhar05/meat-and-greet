@@ -5,9 +5,12 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/prototypeFinalBase.unity
     guid: 9b823068788c4a94e9fde602fd86935c
+  - enabled: 1
+    path: Assets/Scenes/FinalBase.unity
+    guid: 1109ec94e1973a24488012058d9bb3a4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
