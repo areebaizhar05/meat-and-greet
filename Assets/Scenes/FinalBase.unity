@@ -27383,7 +27383,7 @@ MonoBehaviour:
   - {fileID: 918274021}
   - {fileID: 918274025}
   - {fileID: 918274029}
-  coinsNeeded: 0f00000019000000230000002d00000032000000
+  coinsNeeded: 14000000280000003c000000500000005f000000
   earnedColour: {r: 1, g: 1, b: 1, a: 1}
   missingColour: {r: 0.2, g: 0.2, b: 0.2, a: 0.6}
 --- !u!1 &918274010

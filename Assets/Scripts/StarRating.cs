@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class StarRating : MonoBehaviour
 {
     public Image[] stars;                                   //the 5 star images (left to right)
-    public int[] coinsNeeded = { 15, 25, 35, 45, 50 };      //coins u need for 1, 2, 3, 4, 5 stars
+    public int[] coinsNeeded = { 20, 40, 60, 80, 95 };      //coins u need for 1, 2, 3, 4, 5 stars
     public Color earnedColour = Color.white;                //white = star stays its normal yellow
     public Color missingColour = new Color(0.2f, 0.2f, 0.2f, 0.6f);   //dark see through star for the ones u didnt get
 
